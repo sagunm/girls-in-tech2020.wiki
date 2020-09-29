@@ -3,7 +3,7 @@
 Housekeeping:
 - Sagun creates github repository and shares
 - Maya creates Whatsapp group and adds everyone
-- Use Trello or Github to plan work and tasks? Danwand suggests to use Github directly.
+- Use Trello or Github to plan work and tasks? Danwand suggests to use Github directly (check project boards).
 - app built for Android since it will be easier for us to test (3 android phones, others?)
 - first language to build is Spanish - Maya knows advanced level (targeting US market), might need English version to demonstrate?
 
